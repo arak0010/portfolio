@@ -7,6 +7,19 @@ body {
   line-height: 1.6;
 }
 
+/* profile-photo */
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+
 /* Header */
 header {
   background: linear-gradient(135deg, #0a192f, #172a45);
