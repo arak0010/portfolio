@@ -24,10 +24,10 @@ body {
 
 /* Header */
 header {
-    background: linear-gradient(135deg, #0a192f, #172a45);
-    color: white;
-    text-align: center;
-    padding: 70px 25px;
+ background: linear-gradient(135deg, #0a192f, #172a45);
+ color: white;
+ text-align: center;
+ padding: 40px 20px;
 }
 
 header h1 {
